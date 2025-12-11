@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Entorno virtual
+venv/
+env/
+ENV/
+.pipenv/
+Pipfile.lock
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+**/migrations/
+
+# Configuración
+*.env
+.env.*
+secrets.json
+
+# IDE
+.vscode/
+.idea/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
